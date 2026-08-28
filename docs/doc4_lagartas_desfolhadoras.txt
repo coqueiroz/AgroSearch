@@ -1,0 +1,45 @@
+Lagartas Desfolhadoras: Prejuízos e Manejo na Cultura da Soja e do Algodão
+
+Introdução
+
+As lagartas desfolhadoras figuram entre as pragas de maior impacto econômico na sojicultura e na cotonicultura brasileiras. Ao se alimentarem do tecido foliar das plantas, essas lagartas reduzem a área fotossinteticamente ativa, comprometendo diretamente a capacidade da cultura de produzir os fotoassimilados necessários para o desenvolvimento de vagens, no caso da soja, e de maçãs e capulhos, no caso do algodão. Este manual técnico aborda as principais espécies de lagartas desfolhadoras que afetam essas duas culturas, os níveis de dano econômico e as estratégias de manejo integrado recomendadas para técnicos de campo.
+
+Principais espécies e seus danos
+
+Na cultura da soja, a lagarta-da-soja (Anticarsia gemmatalis) é historicamente a espécie desfolhadora mais relevante, sendo capaz, em altas populações, de consumir praticamente toda a área foliar de uma lavoura em poucos dias caso não seja controlada a tempo. Outra espécie de crescente importância é a lagarta-falsa-medideira (Chrysodeixis includens), que tem se tornado mais frequente em razão da seleção causada pelo uso intensivo de determinados grupos de inseticidas.
+
+No algodoeiro, destacam-se espécies como a lagarta-das-maçãs (Heliothis virescens) e a já mencionada Helicoverpa armigera, praga polífaga que ataca tanto folhas quanto estruturas reprodutivas — botões florais, flores e maçãs —, tornando-a particularmente destrutiva por comprometer diretamente a produção de fibra e não apenas o aparato fotossintético da planta.
+
+Níveis de dano econômico
+
+O conceito de nível de dano econômico (NDE) é central no manejo de lagartas desfolhadoras. Ele representa a densidade populacional da praga a partir da qual o custo do controle é compensado pelo prejuízo evitado. Para a soja, em fase vegetativa, a cultura tolera desfolha de até aproximadamente 30% da área foliar sem impacto significativo na produtividade, graças à sua capacidade de compensação fisiológica. Contudo, durante o período reprodutivo — floração e formação de vagens — esse limiar de tolerância cai para cerca de 15%, pois a planta já não possui a mesma capacidade de recuperação, e qualquer desfolha adicional compromete diretamente a fotossíntese necessária ao enchimento de grãos.
+
+No algodoeiro, o limiar de dano é ainda mais rigoroso durante a fase reprodutiva, uma vez que lagartas como a Helicoverpa armigera atacam diretamente estruturas frutíferas, e não apenas as folhas. A perda de um botão floral ou de uma maçã jovem representa perda direta de produção, diferentemente da desfolha pura, que apenas reduz indiretamente a capacidade produtiva da planta.
+
+Monitoramento de campo
+
+O monitoramento regular é a base de qualquer programa de manejo integrado de pragas eficaz. Na soja, o método mais utilizado é o pano de batida, no qual um pano branco é estendido entre duas linhas de plantas, que são então sacudidas para que as lagartas caiam sobre o pano e possam ser contadas. Recomenda-se a amostragem em múltiplos pontos representativos da lavoura, com frequência semanal, intensificando-se a periodicidade durante os estágios reprodutivos, período de maior sensibilidade da cultura ao dano.
+
+No algodoeiro, além do pano de batida, é comum a inspeção direta de estruturas reprodutivas — botões florais, flores e maçãs — em busca de sinais de oviposição ou de pequenas lagartas recém-eclodidas, já que o dano econômico nessa cultura está fortemente associado ao ataque direto a essas estruturas, e não apenas à contagem de lagartas na parte vegetativa da planta.
+
+Estratégias de manejo integrado
+
+O manejo integrado de lagartas desfolhadoras combina múltiplas táticas complementares, reduzindo a dependência exclusiva do controle químico:
+
+1. Controle biológico: o uso de agentes como a vespa Trichogramma para parasitismo de ovos, além de predadores naturais como percevejos predadores e aranhas, contribui para manter as populações de lagartas em níveis abaixo do limiar de dano econômico, especialmente quando a lavoura é manejada de forma a preservar esses inimigos naturais.
+
+2. Cultivares geneticamente modificadas: variedades de soja e algodão com tecnologia Bt, que expressam proteínas tóxicas específicas para lepidópteros, têm reduzido significativamente a necessidade de aplicações de inseticidas para o controle de lagartas desfolhadoras em muitas regiões produtoras.
+
+3. Rotação de princípios ativos: quando o controle químico é necessário, recomenda-se a rotação entre diferentes grupos químicos de inseticidas, evitando a seleção de populações resistentes, um problema crescente especialmente em relação à Helicoverpa armigera.
+
+4. Manejo de refúgio: em áreas com cultivares Bt, a manutenção de áreas de refúgio com plantas não geneticamente modificadas é uma exigência técnica fundamental para retardar a evolução de resistência das populações de lagartas à toxina expressa pela planta.
+
+5. Monitoramento contínuo com registro histórico: a manutenção de registros históricos de infestação por talhão permite identificar áreas recorrentemente problemáticas e ajustar as estratégias de manejo de forma preventiva nas safras seguintes.
+
+Impactos econômicos da ausência de manejo
+
+Levantamentos de campo indicam que lavouras sem monitoramento adequado e sujeitas a infestações não controladas de lagartas desfolhadoras podem apresentar perdas de produtividade superiores a 20%, tanto em soja quanto em algodão, dependendo da intensidade e do momento do ataque em relação ao estágio fenológico da cultura. Esses prejuízos, somados aos custos emergenciais de controle químico em caráter de urgência — geralmente menos eficiente e mais custoso que o manejo planejado —, reforçam a importância do monitoramento sistemático como investimento, e não como custo evitável.
+
+Conclusão
+
+O manejo eficaz das lagartas desfolhadoras na soja e no algodão depende da integração entre monitoramento constante, conhecimento dos níveis de dano econômico específicos para cada estágio fenológico e o uso combinado de táticas de controle biológico, genético e químico. Essa abordagem integrada não apenas protege a produtividade da lavoura, mas também contribui para a sustentabilidade do sistema produtivo a longo prazo, retardando o desenvolvimento de resistência das pragas e preservando os inimigos naturais presentes no agroecossistema.

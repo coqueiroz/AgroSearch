@@ -1,0 +1,47 @@
+Irrigação da Soja Durante o Período de Floração
+
+Introdução
+
+A soja (Glycine max) é uma das culturas mais importantes do agronegócio brasileiro, respondendo por grande parte da produção de grãos do país. Entre os diversos fatores que determinam a produtividade final da lavoura, a disponibilidade de água no solo destaca-se como um dos mais críticos, especialmente durante os estágios reprodutivos da planta. Este manual técnico descreve as necessidades hídricas da soja ao longo do ciclo, com ênfase no período de floração, e apresenta recomendações práticas de manejo de irrigação para técnicos de campo.
+
+A importância da água no ciclo da soja
+
+O ciclo da soja é dividido em estágios vegetativos (V) e reprodutivos (R), sendo os estágios R1 (início do florescimento) até R6 (grão cheio) os mais sensíveis ao déficit hídrico. Durante a floração, a planta destina uma parcela significativa de sua energia para a formação de flores, vagens e, posteriormente, grãos. A falta de água nesse período reduz drasticamente o número de vagens retidas, pois o estresse hídrico induz o aborto floral e a queda prematura de vagens jovens. Estudos de campo mostram que um déficit hídrico severo durante o florescimento pode reduzir a produtividade em mais de 30%, valor muito superior ao impacto de um déficit equivalente em fases vegetativas.
+
+Além da quantidade de água, a regularidade do fornecimento é fundamental. Ciclos de seca seguidos de irrigação excessiva geram estresse oscilante, que compromete o desenvolvimento uniforme das vagens e favorece o aparecimento de doenças fúngicas radiculares, como a podridão de raízes causada por Phytophthora sojae, que prolifera em solos encharcados.
+
+Necessidade hídrica por estágio fenológico
+
+Nos estágios iniciais (V1 a V6), a demanda de água da soja é relativamente baixa, girando em torno de 2 a 3 milímetros por dia. À medida que a planta avança para os estágios R1 (início do florescimento) e R2 (florescimento pleno), essa demanda cresce para 5 a 7 milímetros diários. O pico de consumo hídrico ocorre entre R3 (início da formação de vagens) e R5 (início do enchimento de grãos), podendo ultrapassar 8 milímetros por dia em condições de alta demanda evaporativa, como em dias quentes e de baixa umidade relativa do ar.
+
+Um erro comum no manejo de irrigação é reduzir o fornecimento de água após a floração, sob a suposição de que a planta já "garantiu" sua produção. Na realidade, o período de enchimento de grãos (R5-R6) é tão sensível quanto a floração, pois é quando o peso final dos grãos é definido. Interromper a irrigação precocemente nessa fase compromete diretamente o rendimento em quilogramas por hectare.
+
+Métodos de irrigação recomendados
+
+Existem diversos sistemas de irrigação aplicáveis à cultura da soja, cada um com vantagens e limitações específicas:
+
+1. Irrigação por aspersão (pivô central): é o método mais utilizado em grandes áreas de soja irrigada no Brasil, especialmente em regiões de Cerrado. Permite boa uniformidade de aplicação e facilidade de automação, mas apresenta perdas por evaporação em condições de vento forte e altas temperaturas.
+
+2. Irrigação por gotejamento: embora menos comum em soja de grande escala devido ao custo de instalação, oferece altíssima eficiência no uso da água, entregando-a diretamente na zona radicular e reduzindo perdas por evaporação e escoamento superficial.
+
+3. Irrigação por sulcos: método tradicional, de baixo custo de implantação, mas com eficiência de aplicação inferior aos métodos pressurizados, sendo mais suscetível a perdas por percolação profunda.
+
+Monitoramento do estresse hídrico
+
+O manejo eficiente da irrigação depende de monitoramento constante da umidade do solo e das condições climáticas. Ferramentas recomendadas incluem:
+
+- Tensiômetros e sondas de capacitância, instalados em diferentes profundidades do perfil radicular, para medir diretamente a tensão de água no solo.
+- Balanço hídrico climatológico, que estima a evapotranspiração da cultura (ETc) a partir de dados meteorológicos e do coeficiente de cultura (Kc), específico para cada estágio fenológico da soja.
+- Imagens de sensoriamento remoto e índices de vegetação (como o NDVI), que permitem identificar áreas da lavoura sob estresse hídrico antes mesmo que os sintomas sejam visíveis a olho nu.
+
+Sinais visuais de estresse hídrico na soja incluem o enrolamento das folhas nas horas mais quentes do dia, mudança na coloração para um verde mais opaco e, em estágios avançados, a queda de folhas e vagens. Quando esses sintomas são visíveis, parte do dano à produtividade já ocorreu, reforçando a importância do monitoramento preventivo.
+
+Boas práticas de manejo
+
+Recomenda-se que o técnico de campo estabeleça um calendário de irrigação ajustado semanalmente com base nos dados de evapotranspiração e nas previsões de precipitação. Em regiões com solos de textura arenosa, que possuem menor capacidade de retenção de água, os intervalos entre irrigações devem ser mais curtos, mesmo que os volumes aplicados sejam menores. Já em solos argilosos, com maior capacidade de retenção, é possível espaçar mais as irrigações, aplicando volumes maiores por evento.
+
+Outro aspecto relevante é evitar a irrigação nas horas mais quentes do dia, entre 11h e 15h, período em que as perdas por evaporação são maximizadas, especialmente em sistemas de aspersão. Irrigar no início da manhã ou ao final da tarde reduz significativamente essas perdas e melhora a eficiência do uso da água.
+
+Conclusão
+
+A irrigação adequada durante o período de floração é um dos fatores mais determinantes para a produtividade da soja. O manejo correto exige monitoramento contínuo das condições do solo e do clima, aliado ao conhecimento das necessidades específicas de cada estágio fenológico da cultura. Investimentos em tecnologia de monitoramento e em sistemas de irrigação eficientes tendem a se pagar rapidamente por meio do aumento de produtividade e da redução do desperdício de água, um recurso cada vez mais escasso e valioso para a agricultura sustentável.

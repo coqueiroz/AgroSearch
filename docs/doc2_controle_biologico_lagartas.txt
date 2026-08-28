@@ -1,0 +1,50 @@
+Controle Biológico de Lagartas na Soja com a Vespa Trichogramma
+
+Introdução
+
+O controle biológico de pragas é uma das estratégias mais promissoras dentro do Manejo Integrado de Pragas (MIP) na cultura da soja. Entre os agentes biológicos mais utilizados no Brasil está a vespa do gênero Trichogramma, um microhimenóptero parasitoide que ataca os ovos de diversas espécies de lagartas antes mesmo que elas eclodam e comecem a causar danos às plantas. Este manual descreve a biologia da Trichogramma, seu modo de ação, as vantagens do controle biológico em relação ao controle químico convencional e as práticas recomendadas para sua liberação em lavouras de soja.
+
+Biologia do agente de controle
+
+As vespas do gênero Trichogramma são insetos minúsculos, medindo menos de um milímetro de comprimento, o que as torna quase imperceptíveis a olho nu no campo. Apesar do tamanho reduzido, desempenham um papel fundamental no controle natural de populações de lagartas. A fêmea da Trichogramma localiza os ovos de mariposas — estágio que antecede as lagartas — e deposita seu próprio ovo dentro do ovo do hospedeiro. A larva da vespa se desenvolve internamente, consumindo o conteúdo do ovo hospedeiro e impedindo, assim, a eclosão da lagarta. Esse processo é conhecido como parasitismo de ovos, e é justamente por agir antes do surgimento da lagarta que a Trichogramma é considerada uma ferramenta de controle preventivo, e não apenas curativo.
+
+O ciclo de vida da Trichogramma, do ovo até a emergência do adulto, dura entre 8 e 10 dias em condições ideais de temperatura, o que permite múltiplas gerações ao longo de uma safra, mantendo a pressão de parasitismo sobre a população de pragas de forma contínua.
+
+Principais pragas controladas
+
+Na cultura da soja, a Trichogramma é amplamente utilizada no controle de lagartas de importância econômica, entre elas:
+
+- Lagarta-da-soja (Anticarsia gemmatalis): uma das principais desfolhadoras da cultura, capaz de causar desfolha severa em curtos períodos quando não controlada.
+- Lagarta-falsa-medideira (Chrysodeixis includens): espécie que tem aumentado sua relevância econômica nos últimos anos, especialmente em áreas com uso intensivo de inseticidas de amplo espectro que eliminam seus inimigos naturais.
+- Helicoverpa armigera: praga polífaga de alto potencial destrutivo, que ataca tanto folhas quanto vagens, sendo uma das principais preocupações fitossanitárias da sojicultura moderna.
+
+Ao parasitar os ovos dessas mariposas, a Trichogramma reduz significativamente o número de lagartas que efetivamente eclodem e se alimentam da lavoura, diminuindo a necessidade de aplicações de inseticidas químicos.
+
+Vantagens do controle biológico
+
+O uso da Trichogramma em substituição ou complementação ao controle químico apresenta diversas vantagens agronômicas e ambientais:
+
+1. Preservação de inimigos naturais: diferentemente dos inseticidas de amplo espectro, a liberação de Trichogramma não afeta outros insetos benéficos presentes na lavoura, como predadores de pulgões e outros parasitoides.
+
+2. Ausência de resíduos químicos: por se tratar de um agente biológico, não há período de carência ou risco de resíduos de agrotóxicos nos grãos colhidos, um diferencial importante para mercados que exigem certificação de produção sustentável.
+
+3. Redução da resistência de pragas: o uso contínuo de inseticidas químicos favorece a seleção de populações de lagartas resistentes. O controle biológico, por atuar por mecanismos distintos, ajuda a reduzir essa pressão de seleção.
+
+4. Custo-benefício em larga escala: embora o custo unitário de liberação possa parecer elevado à primeira vista, a redução no número de aplicações de inseticidas ao longo da safra frequentemente torna o manejo biológico economicamente vantajoso, além dos ganhos ambientais associados.
+
+Estratégias de liberação em campo
+
+A eficácia do controle biológico com Trichogramma depende diretamente do momento e da forma de liberação. As recomendações técnicas incluem:
+
+- Monitoramento prévio da lavoura para identificar o início da postura de ovos das mariposas-alvo, geralmente por meio de armadilhas de feromônio que capturam os adultos e indicam o pico de oviposição.
+- Liberação preventiva, iniciada assim que os primeiros ovos são detectados, e não após o surgimento das lagartas, momento em que o parasitoide perde grande parte de sua eficácia.
+- Distribuição uniforme das cartelas ou cápsulas contendo os ovos parasitados pela lavoura, geralmente por meio de aplicação aérea ou terrestre, respeitando a densidade recomendada por hectare, que varia conforme o nível de infestação observado.
+- Liberações sucessivas, em intervalos de sete a dez dias, para manter a pressão de parasitismo ao longo de todo o período crítico de oviposição das pragas-alvo.
+
+Integração com outras práticas de manejo
+
+O controle biológico com Trichogramma funciona melhor quando integrado a outras práticas do Manejo Integrado de Pragas. Isso inclui o monitoramento constante da lavoura por meio de pano de batida, a preservação de áreas de vegetação natural no entorno da lavoura, que servem de refúgio para inimigos naturais, e o uso criterioso de inseticidas seletivos apenas quando estritamente necessário, evitando produtos que eliminem a própria população de Trichogramma liberada.
+
+Conclusão
+
+A utilização da vespa Trichogramma no controle biológico de lagartas representa uma ferramenta estratégica para a sojicultura moderna, alinhando produtividade e sustentabilidade. Seu uso correto, baseado em monitoramento constante e liberações no momento adequado, permite reduzir significativamente a dependência de inseticidas químicos, preservando o equilíbrio ecológico da lavoura e contribuindo para sistemas de produção agrícola mais resilientes a longo prazo.

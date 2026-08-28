@@ -1,0 +1,45 @@
+Adubação Verde com Leguminosas para o Cultivo do Milho
+
+Introdução
+
+A adubação verde é uma prática agrícola consolidada que consiste no cultivo de plantas, geralmente leguminosas, com o objetivo principal de melhorar a fertilidade e a estrutura do solo, sem que sua colheita seja destinada à comercialização. Após atingirem determinado estágio de desenvolvimento, essas plantas são cortadas e incorporadas ao solo, ou deixadas na superfície como cobertura morta, liberando gradualmente nutrientes para a cultura subsequente. Este manual aborda os fundamentos da adubação verde com leguminosas, com foco em sua aplicação para o fornecimento de nitrogênio à cultura do milho, uma das gramíneas mais exigentes nesse nutriente.
+
+O papel do nitrogênio na cultura do milho
+
+O milho (Zea mays) é uma cultura de alta demanda nutricional, e o nitrogênio é o nutriente mais limitante para sua produtividade. Ele é constituinte fundamental da clorofila, de aminoácidos e de proteínas, sendo essencial para o crescimento vegetativo vigoroso e para a formação de grãos com bom teor proteico. A deficiência de nitrogênio manifesta-se visualmente por meio do amarelecimento em "V" nas folhas mais velhas da planta, redução do porte e diminuição significativa da produtividade final.
+
+Tradicionalmente, a adubação nitrogenada do milho é realizada por meio de fertilizantes minerais sintéticos, como a ureia. No entanto, o custo elevado desses insumos, aliado às preocupações ambientais associadas à sua produção e uso — como a volatilização de amônia e a lixiviação de nitrato para lençóis freáticos — tem impulsionado o interesse por fontes alternativas e complementares de nitrogênio, entre elas a fixação biológica realizada por leguminosas.
+
+Fixação biológica de nitrogênio
+
+As leguminosas possuem a capacidade única de estabelecer uma relação simbiótica com bactérias do gênero Rhizobium, que colonizam suas raízes formando nódulos. Dentro desses nódulos, as bactérias realizam a fixação biológica do nitrogênio atmosférico (N2), convertendo-o em formas assimiláveis pelas plantas, como o amônio. Esse processo reduz drasticamente a necessidade de adubação nitrogenada externa para a própria leguminosa e, quando ela é utilizada como adubo verde, disponibiliza parte desse nitrogênio fixado para a cultura implantada em sucessão — no caso deste manual, o milho.
+
+Entre as espécies de leguminosas mais utilizadas como adubo verde antecedendo o milho, destacam-se a crotalária (Crotalaria juncea e Crotalaria spectabilis), o feijão-de-porco (Canavalia ensiformis), o guandu (Cajanus cajan) e a mucuna-preta (Mucuna aterrima). Cada uma dessas espécies apresenta características distintas de ciclo, quantidade de biomassa produzida e capacidade de fixação de nitrogênio, devendo a escolha ser feita conforme as condições edafoclimáticas e o calendário de plantio da propriedade.
+
+Benefícios da adubação verde para o solo
+
+Além do fornecimento de nitrogênio, a adubação verde com leguminosas proporciona uma série de benefícios adicionais à qualidade do solo:
+
+1. Aumento da matéria orgânica: a incorporação ou decomposição da biomassa vegetal eleva progressivamente o teor de matéria orgânica do solo, melhorando sua capacidade de retenção de água e de nutrientes.
+
+2. Melhoria da estrutura física do solo: o sistema radicular das leguminosas, especialmente espécies de raízes profundas como a crotalária, ajuda a romper camadas compactadas e melhora a porosidade e a infiltração de água.
+
+3. Ciclagem de nutrientes: as raízes profundas absorvem nutrientes de camadas mais profundas do solo, que ficariam fora do alcance do sistema radicular mais superficial do milho, e os disponibilizam na camada superficial após a decomposição da biomassa.
+
+4. Supressão de plantas daninhas: a cobertura vegetal densa formada pelas leguminosas durante seu ciclo reduz a incidência de plantas daninhas, tanto pelo sombreamento quanto, em algumas espécies, pela liberação de compostos alelopáticos.
+
+5. Proteção contra erosão: a cobertura do solo proporcionada pela adubação verde reduz o impacto direto das gotas de chuva sobre o solo exposto, diminuindo a erosão hídrica, especialmente relevante em regiões de topografia mais acidentada.
+
+Manejo prático da adubação verde antecedendo o milho
+
+O manejo recomendado consiste em semear a leguminosa escolhida na entressafra, período em que a área normalmente ficaria em pousio. A leguminosa deve se desenvolver até próximo ao florescimento, momento em que a relação carbono/nitrogênio da planta é mais favorável à rápida decomposição e liberação de nutrientes. Nesse ponto, a biomassa é manejada por meio de roçada, rolo-faca ou dessecação química, formando uma cobertura morta sobre o solo.
+
+O milho pode então ser semeado diretamente sobre essa cobertura, em sistema de plantio direto, aproveitando tanto a proteção física proporcionada pela palhada quanto a liberação gradual de nitrogênio à medida que o material vegetal se decompõe ao longo do ciclo da cultura. Estudos de campo indicam que, dependendo da espécie utilizada e das condições de manejo, é possível reduzir a adubação nitrogenada mineral do milho em até 30 a 50%, sem perdas significativas de produtividade.
+
+Considerações econômicas e ambientais
+
+Do ponto de vista econômico, a adubação verde representa uma redução direta nos custos com fertilizantes nitrogenados sintéticos, um dos insumos de maior peso no custo de produção do milho. Do ponto de vista ambiental, reduz a dependência de fertilizantes cuja produção industrial é intensiva em energia fóssil, além de diminuir o risco de contaminação de recursos hídricos por excesso de nitrato proveniente de adubações minerais mal manejadas.
+
+Conclusão
+
+A adubação verde com leguminosas constitui uma prática agronômica de baixo custo e alto retorno para a produtividade sustentável do milho. Ao integrar a fixação biológica de nitrogênio com os demais benefícios físicos e biológicos proporcionados ao solo, essa técnica se consolida como um dos pilares dos sistemas de produção agrícola conservacionistas, contribuindo tanto para a rentabilidade da lavoura quanto para a preservação dos recursos naturais a longo prazo.
