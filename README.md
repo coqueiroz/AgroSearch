@@ -145,8 +145,11 @@ TF-IDF, pois normaliza pelo "tamanho" (norma) dos vetores.
 
 ---
 
-## 📚 Créditos
+## 👥 Equipe
 
 Desafio proposto na disciplina *Tópicos Avançados em Ciência da Computação — Recuperação de Informação
-/ PLN*, UNIPÊ, ministrada pelo **Prof. Me. Ricardo Roberto de Lima**. Implementação do protótipo,
-expansão do corpus de documentos e documentação por **[seu nome aqui]**.
+/ PLN*, UNIPÊ, ministrada pelo **Prof. Me. Ricardo Roberto de Lima**.
+
+- Lucas Rodrigues da Silva Coqueiro
+- Tiago Leal de Lucena
+- Lucas Ribeiro Coutinho
